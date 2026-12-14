@@ -1,0 +1,14 @@
+{
+  "name": "tintas-moba",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "5.x",
+    "@fontsource-variable/manrope": "5.x",
+    "three": "0.170.0"
+  }
+}
